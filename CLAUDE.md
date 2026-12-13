@@ -56,7 +56,7 @@ Treely is a **single binary that runs in two modes**: TUI client (default) and d
 
 ### Platform-specific code
 
-Daemon detachment and process group handling are split by build tag: `fork_unix.go` / `fork_windows.go` for `SysProcAttr`, and `process_unix.go` / `process_windows.go` for `StartProcess`/`Stop`. CI matrix runs Go 1.24 and `stable` on Ubuntu only (see `.github/workflows/ci.yml`); Windows code is build-tag-gated but not exercised in CI.
+Daemon detachment and process group handling are split by build tag: `fork_unix.go` / `fork_windows.go` for `SysProcAttr`, and `process_unix.go` / `process_windows.go` for `StartProcess`/`Stop`. CI matrix runs Go 1.26 (the `go.mod` minimum) and `stable` on both Ubuntu and Windows (see `.github/workflows/ci.yml`).
 
 ## See also
 
